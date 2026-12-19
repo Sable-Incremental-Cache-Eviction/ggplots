@@ -1,10 +1,10 @@
-# Sable plots
+# ggplots
 
-Jupyter notebooks that turn [Sable](https://github.com/Sable-Incremental-Cache-Eviction/sable)'s experiment logs into the paper's figures. Python parses the logs; R and ggplot2 draw the plots through rpy2's `%%R` cells.
+This repository contains the plotting code for [Sable](https://github.com/Sable-Incremental-Cache-Eviction/sable). Its notebooks read the logs of Sable's experiments and generate the figures in the paper.
 
-Run the steps below in order. You need Sable's results first (step 3); after that, the notebooks take about 5 minutes.
+The notebooks need Sable's results, so clone the Sable repository next to this one and run its experiments first (step 3).
 
-## How the two repositories fit together
+## Directory layout
 
 Clone both repositories into the same parent directory. `results/` in this repository is a symbolic link to `../sable/results`, where Sable writes its logs:
 
@@ -93,7 +93,7 @@ cd ../ggplots
 
 `ls results/` should now list `sable-*.log` and `timing-*.log` files.
 
-## 4. Turn the logs into CSVs
+## 4. Generate the CSVs
 
 Two notebooks parse the logs and write `csv/`. Run `results-e2e` first; `results-bm` reads one of its CSVs.
 
@@ -104,7 +104,7 @@ for nb in results-e2e results-bm; do
 done
 ```
 
-## 5. Draw the plots
+## 5. Generate the plots
 
 Each plot notebook reads `csv/` (some also read `results/` and `data/`) and writes PDFs to `generated/`:
 
@@ -139,7 +139,7 @@ for nb in e2e-speedup-and-stale-cache-packets-and-latency e2e-cache-evictions \
 done
 ```
 
-`bm-time-series-stress-test`, `bm-time-series-stale-pkts` and `bm-tte-cdf` replay the measured update costs of the `ovn-logical-switch` runs through a model of Sable's eviction thread. Their figures are projections from those measurements, not measurements of a sustained-churn run.
+`bm-time-series-stress-test`, `bm-time-series-stale-pkts` and `bm-tte-cdf` feed the measured update costs of the `ovn-logical-switch` runs into a model of Sable's eviction thread and plot the model's output.
 
 ## Editing the notebooks
 
