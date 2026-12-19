@@ -10,13 +10,13 @@ Clone both repositories into the same parent directory. `results/` in this repos
 
 ```
 <parent>/
-  sable/
-    results/            sable-<config>-<pattern>.log, timing-<config>-<pattern>.log
-  ggplots/
-    results -> ../sable/results
-    data/               committed inputs that Sable does not produce
-    csv/                written by results-e2e.ipynb and results-bm.ipynb
-    generated/          the PDFs, written by the plot notebooks
+├── sable/
+│   └── results/                    # sable-<config>-<pattern>.log, timing-<config>-<pattern>.log
+└── ggplots/
+    ├── results -> ../sable/results
+    ├── data/                       # Committed inputs that Sable does not produce
+    ├── csv/                        # Written by results-e2e.ipynb and results-bm.ipynb
+    └── generated/                  # The PDFs, written by the plot notebooks
 ```
 
 The notebooks also read three committed inputs from `data/`:
@@ -165,12 +165,19 @@ Run `jupyter lab` from the activated environment to open the notebooks interacti
 ## Repository layout
 
 ```
-results-e2e.ipynb, results-bm.ipynb   logs -> csv/
-e2e-*.ipynb, bm-*.ipynb, motivation.ipynb   csv/, results/, data/ -> generated/
-results -> ../sable/results           Sable's run and timing logs
-data/                                 committed inputs (OVS baseline, CAIDA packet sizes, traversal-size table)
-csv/, generated/                      notebook outputs (gitignored)
-environment.yml                       the "ggplots" conda environment
+ggplots/
+├── results -> ../sable/results     # Sable's run and timing logs
+├── data/                           # Committed inputs: OVS baseline, CAIDA packet sizes, traversal-size table
+├── csv/                            # Notebook outputs (gitignored)
+├── generated/                      # The PDFs (gitignored)
+├── .claude/                        # Agent skills (.agents/ links here)
+├── results-e2e.ipynb               # Logs -> csv/
+├── results-bm.ipynb                # Logs -> csv/
+├── e2e-*.ipynb                     # Plot notebooks: csv/, results/, data/ -> generated/
+├── bm-*.ipynb                      # Plot notebooks: csv/, results/, data/ -> generated/
+├── motivation.ipynb                # Plot notebook: csv/, results/, data/ -> generated/
+├── environment.yml                 # The "ggplots" conda environment
+└── README.md, CLAUDE.md, LICENSE
 ```
 
 ## Reference

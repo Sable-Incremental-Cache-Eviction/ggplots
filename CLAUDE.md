@@ -33,12 +33,16 @@ Python 3.10, R 4.5 and rpy2 3.6, all from conda-forge. Never install into `base`
 ## Layout
 
 ```
-results/  -> ../sable/results   Sable run + timing logs (symbolic link; needs sable cloned alongside)
-data/                           committed inputs: OVS baseline logs (ovs/), CAIDA packet sizes,
-                                the traversal-size table
-results-e2e.ipynb, results-bm.ipynb   logs -> csv/
-bm-*.ipynb, e2e-*.ipynb, motivation.ipynb   csv/ + logs -> generated/*.pdf (19 PDFs)
-csv/, generated/                written by the notebooks; gitignored except .gitkeep
+ggplots/
+├── results -> ../sable/results     # Sable run + timing logs (symbolic link; needs sable cloned alongside)
+├── data/                           # Committed inputs: OVS baseline logs (ovs/), CAIDA packet sizes, the traversal-size table
+├── csv/                            # Written by results-e2e and results-bm; gitignored except .gitkeep
+├── generated/                      # Written by the plot notebooks (19 PDFs); gitignored except .gitkeep
+├── results-e2e.ipynb               # Logs -> csv/
+├── results-bm.ipynb                # Logs -> csv/
+├── bm-*.ipynb                      # csv/ + logs -> generated/*.pdf
+├── e2e-*.ipynb                     # csv/ + logs -> generated/*.pdf
+└── motivation.ipynb                # csv/ + logs -> generated/*.pdf
 ```
 
 Order: `results-e2e`, `results-bm`, then the plot notebooks.
