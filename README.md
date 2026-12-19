@@ -173,6 +173,20 @@ csv/, generated/                      notebook outputs (gitignored)
 environment.yml                       the "ggplots" conda environment
 ```
 
+## Reference
+
+Please cite this paper when using Sable:
+
+```bibtex
+@inproceedings{zulfiqar2027sable,
+title = {{Incremental Cache Eviction for Modern vSwitches}},
+author = {Zulfiqar, Annus and Pfaff, Ben and Antichi, Gianni and Shahbaz, Muhammad},
+booktitle = {Proceedings of the 24th USENIX Symposium on Networked Systems Design and Implementation},
+year = {2027},
+publisher = {USENIX Association},
+}
+```
+
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
