@@ -23,7 +23,7 @@ The notebooks also read three committed inputs from `data/`:
 
 | Path | Contents |
 |---|---|
-| `data/ovs/` | the OVS baseline: `ovs-vswitchd-*.log` (revalidation times) and `ovs-pmd-*.log` (datapath statistics), measured with OVS on separate hardware |
+| `data/ovs/` | the OVS baseline: `ovs-vswitchd-*.log` (revalidation times) and `ovs-pmd-*.log` (datapath statistics), included so that OVS does not need to be rerun |
 | `data/caida-packet-size-distribution-1M.txt` | one million packet sizes from a CAIDA trace, used to convert line rate into packet rate |
 | `data/bm-traversal-size.csv` | the values of the traversal-size figure |
 

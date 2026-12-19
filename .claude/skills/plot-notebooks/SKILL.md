@@ -10,7 +10,7 @@ description: Run or edit the plotting notebooks in this repo. Use when asked to 
 | path | what | where it comes from |
 |---|---|---|
 | `results/` | Sable run logs (`sable-*.log`) and timing logs (`timing-*.log`) | a symbolic link to `../sable/results`; produced by running the experiments in the Sable repository |
-| `data/ovs/` | OVS baseline logs (`ovs-pmd-*`, `ovs-vswitchd-*`) | measured once with OVS on separate hardware; committed |
+| `data/ovs/` | OVS baseline logs (`ovs-pmd-*`, `ovs-vswitchd-*`) | committed, so OVS does not need to be rerun |
 | `data/caida-packet-size-distribution-1M.txt` | packet sizes, for packet rates at line rate | committed |
 | `data/bm-traversal-size.csv` | the traversal-size figure's values | committed; no notebook produces it |
 
