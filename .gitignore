@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+.cursor/
+
+# written by the notebooks
+csv/*
+!csv/.gitkeep
+generated/*
+!generated/.gitkeep

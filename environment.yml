@@ -1,0 +1,44 @@
+# Conda environment for the plotting notebooks: Python drives the analysis and
+# calls R/ggplot2 through rpy2's %%R cells.
+#
+#   conda env create -f environment.yml    # creates env named "ggplots"
+#   conda activate ggplots
+#
+# Every package comes from conda-forge. `nodefaults` asks conda not to add
+# Anaconda's "defaults" channels, but some conda versions add them anyway, and
+# then conda may require accepting Anaconda's Terms of Service. Miniforge (see
+# the README) has no "defaults" channels and avoids the question.
+name: ggplots
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  # Python side
+  - python=3.10
+  - numpy
+  - pandas
+  - nbconvert       # runs the notebooks from the command line
+  - ipykernel       # the "python3" kernel the notebooks use
+  - jupyterlab      # optional, to open the notebooks interactively
+
+  # R and the Python <-> R bridge
+  - r-base=4.5
+  - rpy2=3.6
+
+  # R packages loaded by the %%R cells
+  - r-ggplot2
+  - r-ggpattern     # hatched bars
+  - r-ggthemes
+  - r-gridextra
+  - r-tidyverse
+  - r-dplyr
+  - r-stringr
+  - r-glue
+  - r-data.table
+  - r-hmisc
+  - r-lattice
+  - r-scales
+  - r-rcolorbrewer
+  - r-colorspace
+  - r-plotrix
+  - r-wesanderson

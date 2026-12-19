@@ -1,0 +1,13 @@
+pipeline,technique,time_ms
+OFD,revalidation,311.38
+OFD,sable-naive,155.39
+OFD,sable,35.28
+PSC,revalidation,339.0
+PSC,sable-naive,297.42
+PSC,sable,53.88
+OLS,revalidation,519.11
+OLS,sable-naive,1727.18
+OLS,sable,114.01
+ANT,revalidation,663.38
+ANT,sable-naive,846.95
+ANT,sable,42.94

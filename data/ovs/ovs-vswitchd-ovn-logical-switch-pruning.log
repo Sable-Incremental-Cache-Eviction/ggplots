@@ -1,0 +1,104 @@
+echo <REDACTED> | sudo -S cat /usr/local/var/log/openvswitch/ovs-vswitchd.log
+2026-01-13T21:32:10.738Z|00001|vlog|INFO|opened log file /usr/local/var/log/openvswitch/ovs-vswitchd.log
+2026-01-13T21:32:10.745Z|00002|ovs_numa|INFO|Discovered 24 CPU cores on NUMA node 0
+2026-01-13T21:32:10.745Z|00003|ovs_numa|INFO|Discovered 1 NUMA nodes and 24 CPU cores
+2026-01-13T21:32:10.745Z|00004|reconnect|INFO|unix:/usr/local/var/run/openvswitch/db.sock: connecting...
+2026-01-13T21:32:10.745Z|00005|reconnect|INFO|unix:/usr/local/var/run/openvswitch/db.sock: connected
+2026-01-13T21:32:10.746Z|00006|dpdk|INFO|Using DPDK 21.11.0
+2026-01-13T21:32:10.746Z|00007|dpdk|INFO|DPDK Enabled - initializing...
+2026-01-13T21:32:10.746Z|00008|dpdk|INFO|No vhost-sock-dir provided - defaulting to /usr/local/var/run/openvswitch
+2026-01-13T21:32:10.746Z|00009|dpdk|INFO|IOMMU support for vhost-user-client disabled.
+2026-01-13T21:32:10.746Z|00010|dpdk|INFO|POSTCOPY support for vhost-user-client disabled.
+2026-01-13T21:32:10.746Z|00011|dpdk|INFO|Per port memory for DPDK devices disabled.
+2026-01-13T21:32:10.746Z|00012|dpdk|INFO|EAL ARGS: ovs-vswitchd --in-memory -l 0.
+2026-01-13T21:32:10.752Z|00013|dpdk|INFO|EAL: Detected CPU lcores: 24
+2026-01-13T21:32:10.752Z|00014|dpdk|INFO|EAL: Detected NUMA nodes: 1
+2026-01-13T21:32:10.752Z|00015|dpdk|INFO|EAL: Detected static linkage of DPDK
+2026-01-13T21:32:10.756Z|00016|dpdk|INFO|EAL: Selected IOVA mode 'PA'
+2026-01-13T21:32:10.757Z|00017|dpdk|INFO|EAL: VFIO support initialized
+2026-01-13T21:32:10.974Z|00018|dpdk|INFO|EAL: Probe PCI driver: net_i40e (8086:1583) device: 0000:06:10.0 (socket 0)
+2026-01-13T21:32:11.046Z|00001|dpdk|ERR|EAL: Error reading from file descriptor 20: Input/output error
+2026-01-13T21:32:11.047Z|00019|dpdk|INFO|EAL: Probe PCI driver: net_i40e (8086:1583) device: 0000:06:10.1 (socket 0)
+2026-01-13T21:32:11.118Z|00002|dpdk|ERR|EAL: Error reading from file descriptor 22: Input/output error
+2026-01-13T21:32:11.120Z|00020|dpdk|INFO|EAL: Probe PCI driver: net_virtio (1af4:1000) device: 0000:06:12.0 (socket 0)
+2026-01-13T21:32:11.120Z|00021|dpdk|ERR|eth_virtio_pci_init(): Failed to init PCI device
+2026-01-13T21:32:11.120Z|00022|dpdk|ERR|EAL: Requested device 0000:06:12.0 cannot be used
+2026-01-13T21:32:11.122Z|00023|dpdk|WARN|TELEMETRY: No legacy callbacks, legacy socket not created
+2026-01-13T21:32:11.124Z|00024|dpdk|INFO|DPDK Enabled - initialized
+2026-01-13T21:32:11.127Z|00025|bridge|INFO|ovs-vswitchd (Open vSwitch) 2.17.90
+2026-01-13T21:32:11.127Z|00002|vlog(monitor)|INFO|closing log file
+2026-01-13T21:32:11.167Z|00026|pmd_perf|INFO|DPDK provided TSC frequency: 2600000 KHz
+2026-01-13T21:32:11.171Z|00027|dpif_netdev_extract|INFO|Default MFEX Extract implementation is scalar.
+2026-01-13T21:32:11.174Z|00028|dpif_netdev_impl|INFO|Default DPIF implementation is dpif_scalar.
+2026-01-13T21:32:11.177Z|00029|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports recirculation
+2026-01-13T21:32:11.177Z|00030|ofproto_dpif|INFO|netdev@ovs-netdev: VLAN header stack length probed as 1
+2026-01-13T21:32:11.177Z|00031|ofproto_dpif|INFO|netdev@ovs-netdev: MPLS label stack length probed as 3
+2026-01-13T21:32:11.177Z|00032|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports truncate action
+2026-01-13T21:32:11.177Z|00033|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports unique flow ids
+2026-01-13T21:32:11.177Z|00034|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports clone action
+2026-01-13T21:32:11.177Z|00035|ofproto_dpif|INFO|netdev@ovs-netdev: Max sample nesting level probed as 10
+2026-01-13T21:32:11.177Z|00036|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports eventmask in conntrack action
+2026-01-13T21:32:11.177Z|00037|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_clear action
+2026-01-13T21:32:11.177Z|00038|ofproto_dpif|INFO|netdev@ovs-netdev: Max dp_hash algorithm probed to be 1
+2026-01-13T21:32:11.177Z|00039|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports check_pkt_len action
+2026-01-13T21:32:11.177Z|00040|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports timeout policy in conntrack action
+2026-01-13T21:32:11.177Z|00041|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_zero_snat
+2026-01-13T21:32:11.177Z|00042|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports add_mpls action
+2026-01-13T21:32:11.177Z|00043|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_state
+2026-01-13T21:32:11.177Z|00044|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_zone
+2026-01-13T21:32:11.177Z|00045|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_mark
+2026-01-13T21:32:11.177Z|00046|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_label
+2026-01-13T21:32:11.177Z|00047|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_state_nat
+2026-01-13T21:32:11.177Z|00048|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_orig_tuple
+2026-01-13T21:32:11.177Z|00049|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_orig_tuple6
+2026-01-13T21:32:11.177Z|00050|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports IPv6 ND Extensions
+2026-01-13T21:32:11.177Z|00051|ofproto_dpif_upcall|INFO|Setting n-handler-threads to 1, setting n-revalidator-threads to 1
+2026-01-13T21:32:11.177Z|00052|ofproto_dpif_upcall|INFO|Starting 2 threads
+2026-01-13T21:32:11.183Z|00053|dpif_netdev|INFO|PMD performance metrics collection enabled
+2026-01-13T21:32:11.183Z|00054|dpif_netdev|INFO|pmd-rxq-affinity isolates PMD core
+2026-01-13T21:32:11.183Z|00055|dpif_netdev|INFO|PMD auto load balance interval set to 1 mins
+2026-01-13T21:32:11.183Z|00056|dpif_netdev|INFO|PMD auto load balance improvement threshold set to 25%
+2026-01-13T21:32:11.183Z|00057|dpif_netdev|INFO|PMD auto load balance load threshold set to 95%
+2026-01-13T21:32:11.183Z|00058|dpif_netdev|INFO|PMD auto load balance is disabled.
+2026-01-13T21:32:11.185Z|00059|bridge|INFO|bridge test-br-0: added interface test-br-0 on port 65534
+2026-01-13T21:32:11.185Z|00060|bridge|INFO|bridge test-br-0: using datapath ID 00007a36411a2242
+2026-01-13T21:32:11.185Z|00061|connmgr|INFO|test-br-0: added service controller "punix:/usr/local/var/run/openvswitch/test-br-0.mgmt"
+2026-01-13T21:32:11.199Z|00062|dpif_netdev|INFO|PMD thread on numa_id: 0, core id:  0 created.
+2026-01-13T21:32:11.199Z|00063|dpif_netdev|INFO|There are 1 pmd threads on numa node 0
+2026-01-13T21:32:11.199Z|00064|dpdk|INFO|Device with port_id=0 already stopped
+2026-01-13T21:32:11.199Z|00001|dpdk(pmd-c00/id:7)|INFO|PMD thread uses DPDK lcore 1.
+2026-01-13T21:32:11.301Z|00065|netdev_dpdk|INFO|Port 0: 3c:ec:ef:32:f0:18
+2026-01-13T21:32:11.302Z|00066|dpif_netdev|INFO|Performing pmd to rx queue assignment using cycles algorithm.
+2026-01-13T21:32:11.302Z|00067|dpif_netdev|INFO|Core  0 on numa node 0 assigned port 'p1' rx queue 0 (measured processing cycles 0).
+2026-01-13T21:32:11.302Z|00068|bridge|INFO|bridge test-br-0: added interface p1 on port 1
+2026-01-13T21:32:11.302Z|00069|bridge|INFO|bridge test-br-0: using datapath ID 00003cecef32f018
+2026-01-13T21:32:11.312Z|00070|dpdk|INFO|Device with port_id=1 already stopped
+2026-01-13T21:32:11.376Z|00071|netdev_dpdk|INFO|Port 1: 3c:ec:ef:32:f0:19
+2026-01-13T21:32:11.376Z|00072|dpif_netdev|INFO|Performing pmd to rx queue assignment using cycles algorithm.
+2026-01-13T21:32:11.376Z|00073|dpif_netdev|INFO|Core  0 on numa node 0 assigned port 'p1' rx queue 0 (measured processing cycles 0).
+2026-01-13T21:32:11.376Z|00074|dpif_netdev|INFO|Core  0 on numa node 0 assigned port 'p2' rx queue 0 (measured processing cycles 0).
+2026-01-13T21:32:11.376Z|00075|bridge|INFO|bridge test-br-0: added interface p2 on port 2
+2026-01-13T21:32:16.128Z|00001|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T21:32:21.130Z|00076|memory|INFO|136404 kB peak resident set size after 10.4 seconds
+2026-01-13T21:32:21.130Z|00077|memory|INFO|handlers:1 idl-cells:210 ports:3 revalidators:1 rules:4 udpif keys:2
+2026-01-13T21:32:25.747Z|00002|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T21:32:29.055Z|00078|connmgr|INFO|test-br-0<->unix#2: 26135 flow_mods in the last 3 s (26135 adds)
+2026-01-13T21:32:53.267Z|00002|ofproto_dpif_xlate(pmd-c00/id:7)|INFO|skipping output to input port on bridge test-br-0 while processing in_port=2,vlan_tci=0x0000,dl_src=3c:ec:ef:32:f6:3d,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc
+2026-01-13T21:33:01.142Z|00079|memory|INFO|peak resident set size grew 275% in last 40.0 seconds, from 136404 kB to 511884 kB
+2026-01-13T21:33:01.142Z|00080|memory|INFO|handlers:1 idl-cells:210 ports:3 revalidators:1 rules:26139 udpif keys:92523
+2026-01-13T21:33:19.909Z|00003|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92523, megaflows_revalidated=92523, duration=530ms, flow_limit=200000
+2026-01-13T21:33:20.189Z|00081|connmgr|INFO|test-br-0<->unix#12: 2900 flow_mods in the last 0 s (2900 adds)
+2026-01-13T21:33:20.426Z|00004|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=91602, megaflows_revalidated=91655, duration=517ms, flow_limit=200000
+2026-01-13T21:33:20.909Z|00005|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=90173, megaflows_revalidated=90004, duration=483ms, flow_limit=200000
+2026-01-13T21:33:31.664Z|00006|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92361, megaflows_revalidated=92425, duration=544ms, flow_limit=200000
+2026-01-13T21:33:31.941Z|00082|connmgr|INFO|test-br-0<->unix#15: 2900 flow_mods in the last 0 s (2900 deletes)
+2026-01-13T21:33:32.180Z|00007|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92459, megaflows_revalidated=92484, duration=516ms, flow_limit=200000
+2026-01-13T21:33:32.682Z|00008|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92507, megaflows_revalidated=92490, duration=502ms, flow_limit=200000
+2026-01-13T21:33:43.025Z|00009|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92523, megaflows_revalidated=92523, duration=529ms, flow_limit=200000
+2026-01-13T21:33:43.300Z|00083|connmgr|INFO|test-br-0<->unix#18: 2900 flow_mods in the last 0 s (2900 adds)
+2026-01-13T21:33:43.534Z|00010|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92500, megaflows_revalidated=92498, duration=509ms, flow_limit=200000
+2026-01-13T21:33:44.038Z|00011|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92453, megaflows_revalidated=92453, duration=505ms, flow_limit=200000
+2026-01-13T21:33:51.647Z|00012|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92523, megaflows_revalidated=92523, duration=563ms, flow_limit=200000
+2026-01-13T21:33:51.921Z|00084|connmgr|INFO|test-br-0<->unix#21: 2900 flow_mods in the last 0 s (2900 deletes)
+2026-01-13T21:33:52.158Z|00013|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92523, megaflows_revalidated=92523, duration=510ms, flow_limit=200000
+2026-01-13T21:33:52.652Z|00014|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=92523, megaflows_revalidated=92523, duration=494ms, flow_limit=200000

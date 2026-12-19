@@ -1,0 +1,289 @@
+echo <REDACTED> | sudo -S cat /usr/local/var/log/openvswitch/ovs-vswitchd.log
+2026-01-13T22:17:33.825Z|00001|vlog|INFO|opened log file /usr/local/var/log/openvswitch/ovs-vswitchd.log
+2026-01-13T22:17:33.833Z|00002|ovs_numa|INFO|Discovered 24 CPU cores on NUMA node 0
+2026-01-13T22:17:33.833Z|00003|ovs_numa|INFO|Discovered 1 NUMA nodes and 24 CPU cores
+2026-01-13T22:17:33.833Z|00004|reconnect|INFO|unix:/usr/local/var/run/openvswitch/db.sock: connecting...
+2026-01-13T22:17:33.833Z|00005|reconnect|INFO|unix:/usr/local/var/run/openvswitch/db.sock: connected
+2026-01-13T22:17:33.834Z|00006|dpdk|INFO|Using DPDK 21.11.0
+2026-01-13T22:17:33.834Z|00007|dpdk|INFO|DPDK Enabled - initializing...
+2026-01-13T22:17:33.834Z|00008|dpdk|INFO|No vhost-sock-dir provided - defaulting to /usr/local/var/run/openvswitch
+2026-01-13T22:17:33.834Z|00009|dpdk|INFO|IOMMU support for vhost-user-client disabled.
+2026-01-13T22:17:33.834Z|00010|dpdk|INFO|POSTCOPY support for vhost-user-client disabled.
+2026-01-13T22:17:33.834Z|00011|dpdk|INFO|Per port memory for DPDK devices disabled.
+2026-01-13T22:17:33.834Z|00012|dpdk|INFO|EAL ARGS: ovs-vswitchd --in-memory -l 0.
+2026-01-13T22:17:33.841Z|00013|dpdk|INFO|EAL: Detected CPU lcores: 24
+2026-01-13T22:17:33.841Z|00014|dpdk|INFO|EAL: Detected NUMA nodes: 1
+2026-01-13T22:17:33.841Z|00015|dpdk|INFO|EAL: Detected static linkage of DPDK
+2026-01-13T22:17:33.845Z|00016|dpdk|INFO|EAL: Selected IOVA mode 'PA'
+2026-01-13T22:17:33.846Z|00017|dpdk|INFO|EAL: VFIO support initialized
+2026-01-13T22:17:34.081Z|00018|dpdk|INFO|EAL: Probe PCI driver: net_i40e (8086:1583) device: 0000:06:10.0 (socket 0)
+2026-01-13T22:17:34.151Z|00001|dpdk|ERR|EAL: Error reading from file descriptor 20: Input/output error
+2026-01-13T22:17:34.153Z|00019|dpdk|INFO|EAL: Probe PCI driver: net_i40e (8086:1583) device: 0000:06:10.1 (socket 0)
+2026-01-13T22:17:34.223Z|00002|dpdk|ERR|EAL: Error reading from file descriptor 22: Input/output error
+2026-01-13T22:17:34.224Z|00020|dpdk|INFO|EAL: Probe PCI driver: net_virtio (1af4:1000) device: 0000:06:12.0 (socket 0)
+2026-01-13T22:17:34.224Z|00021|dpdk|ERR|eth_virtio_pci_init(): Failed to init PCI device
+2026-01-13T22:17:34.224Z|00022|dpdk|ERR|EAL: Requested device 0000:06:12.0 cannot be used
+2026-01-13T22:17:34.226Z|00023|dpdk|WARN|TELEMETRY: No legacy callbacks, legacy socket not created
+2026-01-13T22:17:34.229Z|00024|dpdk|INFO|DPDK Enabled - initialized
+2026-01-13T22:17:34.232Z|00025|bridge|INFO|ovs-vswitchd (Open vSwitch) 2.17.90
+2026-01-13T22:17:34.232Z|00002|vlog(monitor)|INFO|closing log file
+2026-01-13T22:17:34.275Z|00026|pmd_perf|INFO|DPDK provided TSC frequency: 2600000 KHz
+2026-01-13T22:17:34.279Z|00027|dpif_netdev_extract|INFO|Default MFEX Extract implementation is scalar.
+2026-01-13T22:17:34.282Z|00028|dpif_netdev_impl|INFO|Default DPIF implementation is dpif_scalar.
+2026-01-13T22:17:34.285Z|00029|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports recirculation
+2026-01-13T22:17:34.285Z|00030|ofproto_dpif|INFO|netdev@ovs-netdev: VLAN header stack length probed as 1
+2026-01-13T22:17:34.285Z|00031|ofproto_dpif|INFO|netdev@ovs-netdev: MPLS label stack length probed as 3
+2026-01-13T22:17:34.285Z|00032|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports truncate action
+2026-01-13T22:17:34.285Z|00033|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports unique flow ids
+2026-01-13T22:17:34.285Z|00034|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports clone action
+2026-01-13T22:17:34.285Z|00035|ofproto_dpif|INFO|netdev@ovs-netdev: Max sample nesting level probed as 10
+2026-01-13T22:17:34.285Z|00036|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports eventmask in conntrack action
+2026-01-13T22:17:34.285Z|00037|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_clear action
+2026-01-13T22:17:34.285Z|00038|ofproto_dpif|INFO|netdev@ovs-netdev: Max dp_hash algorithm probed to be 1
+2026-01-13T22:17:34.285Z|00039|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports check_pkt_len action
+2026-01-13T22:17:34.285Z|00040|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports timeout policy in conntrack action
+2026-01-13T22:17:34.285Z|00041|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_zero_snat
+2026-01-13T22:17:34.285Z|00042|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports add_mpls action
+2026-01-13T22:17:34.285Z|00043|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_state
+2026-01-13T22:17:34.285Z|00044|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_zone
+2026-01-13T22:17:34.285Z|00045|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_mark
+2026-01-13T22:17:34.285Z|00046|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_label
+2026-01-13T22:17:34.285Z|00047|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_state_nat
+2026-01-13T22:17:34.285Z|00048|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_orig_tuple
+2026-01-13T22:17:34.285Z|00049|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports ct_orig_tuple6
+2026-01-13T22:17:34.285Z|00050|ofproto_dpif|INFO|netdev@ovs-netdev: Datapath supports IPv6 ND Extensions
+2026-01-13T22:17:34.285Z|00051|ofproto_dpif_upcall|INFO|Setting n-handler-threads to 1, setting n-revalidator-threads to 1
+2026-01-13T22:17:34.285Z|00052|ofproto_dpif_upcall|INFO|Starting 2 threads
+2026-01-13T22:17:34.290Z|00053|dpif_netdev|INFO|PMD performance metrics collection enabled
+2026-01-13T22:17:34.290Z|00054|dpif_netdev|INFO|pmd-rxq-affinity isolates PMD core
+2026-01-13T22:17:34.290Z|00055|dpif_netdev|INFO|PMD auto load balance interval set to 1 mins
+2026-01-13T22:17:34.290Z|00056|dpif_netdev|INFO|PMD auto load balance improvement threshold set to 25%
+2026-01-13T22:17:34.290Z|00057|dpif_netdev|INFO|PMD auto load balance load threshold set to 95%
+2026-01-13T22:17:34.290Z|00058|dpif_netdev|INFO|PMD auto load balance is disabled.
+2026-01-13T22:17:34.292Z|00059|bridge|INFO|bridge test-br-0: added interface test-br-0 on port 65534
+2026-01-13T22:17:34.292Z|00060|bridge|INFO|bridge test-br-0: using datapath ID 0000622533fb474c
+2026-01-13T22:17:34.292Z|00061|connmgr|INFO|test-br-0: added service controller "punix:/usr/local/var/run/openvswitch/test-br-0.mgmt"
+2026-01-13T22:17:34.306Z|00062|dpif_netdev|INFO|PMD thread on numa_id: 0, core id:  0 created.
+2026-01-13T22:17:34.306Z|00063|dpif_netdev|INFO|There are 1 pmd threads on numa node 0
+2026-01-13T22:17:34.306Z|00064|dpdk|INFO|Device with port_id=0 already stopped
+2026-01-13T22:17:34.306Z|00001|dpdk(pmd-c00/id:7)|INFO|PMD thread uses DPDK lcore 1.
+2026-01-13T22:17:34.408Z|00065|netdev_dpdk|INFO|Port 0: 3c:ec:ef:32:f0:18
+2026-01-13T22:17:34.408Z|00066|dpif_netdev|INFO|Performing pmd to rx queue assignment using cycles algorithm.
+2026-01-13T22:17:34.408Z|00067|dpif_netdev|INFO|Core  0 on numa node 0 assigned port 'p1' rx queue 0 (measured processing cycles 0).
+2026-01-13T22:17:34.408Z|00068|bridge|INFO|bridge test-br-0: added interface p1 on port 1
+2026-01-13T22:17:34.408Z|00069|bridge|INFO|bridge test-br-0: using datapath ID 00003cecef32f018
+2026-01-13T22:17:34.419Z|00070|dpdk|INFO|Device with port_id=1 already stopped
+2026-01-13T22:17:34.479Z|00071|netdev_dpdk|INFO|Port 1: 3c:ec:ef:32:f0:19
+2026-01-13T22:17:34.479Z|00072|dpif_netdev|INFO|Performing pmd to rx queue assignment using cycles algorithm.
+2026-01-13T22:17:34.479Z|00073|dpif_netdev|INFO|Core  0 on numa node 0 assigned port 'p1' rx queue 0 (measured processing cycles 0).
+2026-01-13T22:17:34.479Z|00074|dpif_netdev|INFO|Core  0 on numa node 0 assigned port 'p2' rx queue 0 (measured processing cycles 0).
+2026-01-13T22:17:34.479Z|00075|bridge|INFO|bridge test-br-0: added interface p2 on port 2
+2026-01-13T22:17:39.233Z|00001|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:44.233Z|00076|memory|INFO|136404 kB peak resident set size after 10.4 seconds
+2026-01-13T22:17:44.233Z|00077|memory|INFO|handlers:1 idl-cells:210 ports:3 revalidators:1 rules:4 udpif keys:2
+2026-01-13T22:17:50.289Z|00002|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.294Z|00003|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.299Z|00004|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.304Z|00005|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.309Z|00006|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.314Z|00007|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.319Z|00008|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.324Z|00009|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.329Z|00010|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.334Z|00011|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.339Z|00012|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.344Z|00013|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.349Z|00014|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.354Z|00015|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.359Z|00016|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.364Z|00017|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.369Z|00018|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.374Z|00019|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.379Z|00020|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.384Z|00021|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.390Z|00022|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.394Z|00023|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.399Z|00024|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.404Z|00025|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.409Z|00026|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.414Z|00027|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.419Z|00028|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.425Z|00029|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.430Z|00030|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.435Z|00031|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.441Z|00032|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.446Z|00033|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.451Z|00034|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.456Z|00035|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.460Z|00036|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.466Z|00037|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.471Z|00038|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.476Z|00039|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.481Z|00040|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.486Z|00041|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.491Z|00042|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.495Z|00043|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.501Z|00044|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.506Z|00045|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.511Z|00046|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.516Z|00047|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.521Z|00048|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.526Z|00049|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.531Z|00050|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.537Z|00051|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.542Z|00052|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.547Z|00053|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.552Z|00054|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.558Z|00055|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.563Z|00056|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.567Z|00057|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.573Z|00058|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.578Z|00059|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.583Z|00060|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.588Z|00061|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.593Z|00062|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.598Z|00063|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.603Z|00064|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.609Z|00065|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.614Z|00066|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.619Z|00067|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.624Z|00068|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.629Z|00069|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.634Z|00070|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.639Z|00071|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.644Z|00072|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.648Z|00073|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.654Z|00074|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.659Z|00075|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.664Z|00076|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.669Z|00077|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.675Z|00078|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.680Z|00079|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.685Z|00080|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.690Z|00081|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.694Z|00082|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.700Z|00083|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.705Z|00084|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.710Z|00085|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.714Z|00086|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.720Z|00087|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.725Z|00088|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.730Z|00089|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.735Z|00090|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.739Z|00091|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.745Z|00092|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.750Z|00093|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.755Z|00094|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.760Z|00095|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.765Z|00096|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.770Z|00097|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.775Z|00098|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.779Z|00099|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.785Z|00100|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.790Z|00101|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.795Z|00102|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.800Z|00103|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.806Z|00104|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.811Z|00105|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.816Z|00106|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.821Z|00107|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.827Z|00108|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.832Z|00109|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.837Z|00110|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.841Z|00111|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.847Z|00112|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.852Z|00113|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.857Z|00114|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.861Z|00115|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.867Z|00116|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.872Z|00117|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.877Z|00118|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.883Z|00119|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.888Z|00120|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.893Z|00121|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.897Z|00122|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.903Z|00123|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.908Z|00124|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.913Z|00125|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.918Z|00126|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.924Z|00127|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.929Z|00128|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.934Z|00129|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.939Z|00130|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.944Z|00131|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.949Z|00132|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.954Z|00133|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.959Z|00134|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.964Z|00135|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.969Z|00136|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.974Z|00137|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.979Z|00138|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.984Z|00139|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.989Z|00140|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.994Z|00141|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:50.999Z|00142|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.004Z|00143|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.009Z|00144|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.014Z|00145|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.019Z|00146|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.024Z|00147|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.029Z|00148|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.034Z|00149|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.039Z|00150|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.044Z|00151|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.048Z|00152|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.054Z|00153|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.059Z|00154|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.064Z|00155|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.069Z|00156|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.075Z|00157|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.080Z|00158|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.084Z|00159|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.090Z|00160|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.095Z|00161|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.100Z|00162|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.105Z|00163|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.110Z|00164|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.115Z|00165|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.120Z|00166|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.125Z|00167|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.130Z|00168|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.134Z|00169|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.140Z|00170|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.145Z|00171|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.150Z|00172|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.155Z|00173|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.160Z|00174|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.165Z|00175|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.170Z|00176|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.175Z|00177|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.180Z|00178|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.185Z|00179|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.190Z|00180|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.195Z|00181|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.201Z|00182|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.206Z|00183|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.211Z|00184|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.215Z|00185|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.221Z|00186|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.226Z|00187|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.231Z|00188|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.236Z|00189|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=2, megaflows_revalidated=2, duration=1ms, flow_limit=200000
+2026-01-13T22:17:51.991Z|00078|connmgr|INFO|test-br-0<->unix#2: 13913 flow_mods in the last 1 s (13913 adds)
+2026-01-13T22:18:19.981Z|00002|ofproto_dpif_xlate(pmd-c00/id:7)|INFO|skipping output to input port on bridge test-br-0 while processing in_port=2,vlan_tci=0x0000,dl_src=3c:ec:ef:32:f6:3d,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc
+2026-01-13T22:18:24.246Z|00079|memory|INFO|peak resident set size grew 164% in last 40.0 seconds, from 136404 kB to 360004 kB
+2026-01-13T22:18:24.246Z|00080|memory|INFO|handlers:1 idl-cells:210 ports:3 revalidators:1 rules:13917 udpif keys:57024
+2026-01-13T22:18:51.019Z|00081|connmgr|INFO|test-br-0<->unix#16: 110 flow_mods in the last 0 s (110 adds)
+2026-01-13T22:18:51.687Z|00190|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=87181, megaflows_revalidated=87245, duration=711ms, flow_limit=200000
+2026-01-13T22:18:52.279Z|00191|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=75032, megaflows_revalidated=73482, duration=592ms, flow_limit=200000
+2026-01-13T22:18:54.256Z|00082|memory|INFO|peak resident set size grew 51% in last 30.0 seconds, from 360004 kB to 544272 kB
+2026-01-13T22:18:54.257Z|00083|memory|INFO|handlers:1 idl-cells:210 ports:3 revalidators:1 rules:14027 udpif keys:80442
+2026-01-13T22:19:02.276Z|00084|connmgr|INFO|test-br-0<->unix#19: 110 flow_mods in the last 0 s (110 deletes)
+2026-01-13T22:19:02.874Z|00192|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=89193, megaflows_revalidated=89377, duration=643ms, flow_limit=200000
+2026-01-13T22:19:03.500Z|00193|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=89539, megaflows_revalidated=89379, duration=626ms, flow_limit=200000
+2026-01-13T22:19:10.613Z|00085|connmgr|INFO|test-br-0<->unix#22: 110 flow_mods in the last 0 s (110 adds)
+2026-01-13T22:19:11.291Z|00194|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=89998, megaflows_revalidated=89998, duration=720ms, flow_limit=200000
+2026-01-13T22:19:11.955Z|00195|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=89259, megaflows_revalidated=89250, duration=664ms, flow_limit=200000
+2026-01-13T22:19:17.073Z|00086|connmgr|INFO|test-br-0<->unix#25: 110 flow_mods in the last 0 s (110 deletes)
+2026-01-13T22:19:17.677Z|00196|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=90013, megaflows_revalidated=90013, duration=650ms, flow_limit=200000
+2026-01-13T22:19:18.313Z|00197|ofproto_dpif_upcall(revalidator6)|INFO|OVS Revalidation: flows=90013, megaflows_revalidated=90013, duration=636ms, flow_limit=200000
