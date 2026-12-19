@@ -18,6 +18,7 @@ Detailed procedures live in `.claude/skills/`. Read the relevant one before acti
 | `plot-notebooks` | running and editing notebooks, run order, display labels vs data keys |
 | `stress-test-trace` | the three sustained-churn notebooks and their shared model |
 | `no-ai-slop` | editing prose (README, docs, skills) to remove AI-writing patterns; from [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop), MIT |
+| `technical-writing` | writing and revising READMEs, docs and skills: concise, direct technical prose; use together with `no-ai-slop` |
 
 ## Environment
 

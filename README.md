@@ -2,7 +2,7 @@
 
 This repository contains the plotting code for [Sable](https://github.com/Sable-Incremental-Cache-Eviction/sable). Its notebooks read the logs of Sable's experiments and generate the figures in the paper.
 
-The notebooks need Sable's results, so clone the Sable repository next to this one and run its experiments first (step 3).
+The notebooks need Sable's results. Clone the Sable repository next to this one and run its experiments first (step 3).
 
 ## Directory layout
 
@@ -19,9 +19,9 @@ Clone both repositories into the same parent directory. `results/` in this repos
     generated/          the PDFs, written by the plot notebooks
 ```
 
-The notebooks also read three committed inputs in `data/`:
+The notebooks also read three committed inputs from `data/`:
 
-| Path | What it is |
+| Path | Contents |
 |---|---|
 | `data/ovs/` | the OVS baseline: `ovs-vswitchd-*.log` (revalidation times) and `ovs-pmd-*.log` (datapath statistics), measured with OVS on separate hardware |
 | `data/caida-packet-size-distribution-1M.txt` | one million packet sizes from a CAIDA trace, used to convert line rate into packet rate |
@@ -29,7 +29,7 @@ The notebooks also read three committed inputs in `data/`:
 
 ## 1. Install conda
 
-The notebooks run in their own conda environment. If you already installed conda for Sable, skip to step 2. Otherwise, install [Miniforge](https://github.com/conda-forge/miniforge), which uses the conda-forge channel only:
+The notebooks use their own conda environment. If conda is already installed, for example for Sable, skip to step 2. Otherwise, install [Miniforge](https://github.com/conda-forge/miniforge):
 
 ```bash
 curl -fsSL -o /tmp/miniforge.sh \
@@ -38,7 +38,7 @@ bash /tmp/miniforge.sh -b -p "$HOME/miniforge3"
 source "$HOME/miniforge3/etc/profile.d/conda.sh"
 ```
 
-Miniconda and Anaconda also work. Recent versions of those installers include Anaconda's `defaults` channels, and conda may then refuse to create environments until you accept Anaconda's Terms of Service (`CondaToSNonInteractiveError`). Every package here comes from conda-forge, so either accept those terms yourself (`conda tos accept`) or use Miniforge.
+Miniconda and Anaconda also work, but recent versions include Anaconda's `defaults` channels and may refuse to create environments until you accept Anaconda's Terms of Service (`CondaToSNonInteractiveError`). All packages come from conda-forge, so either run `conda tos accept` or use Miniforge.
 
 ## 2. Clone the repository and create the environment
 
@@ -52,14 +52,14 @@ conda env create -f environment.yml    # creates the "ggplots" environment (a fe
 conda activate ggplots
 ```
 
-[environment.yml](environment.yml) installs Python 3.10, R 4.5, rpy2 3.6, Jupyter's command-line tools and the R packages the notebooks load. Check the R bridge:
+[environment.yml](environment.yml) installs Python 3.10, R 4.5, rpy2 3.6, Jupyter's command-line tools and the R packages that the notebooks load. Verify the R bridge and the results link:
 
 ```bash
 python -c "from rpy2.robjects import r; print(r('R.version.string')[0])"   # R version 4.5.x ...
 ls -l results                                                                # results -> ../sable/results
 ```
 
-In every new terminal, activate the environment and work from the repository root before running any command below:
+In each new terminal, activate the environment and change to the repository root:
 
 ```bash
 source "$HOME/miniforge3/etc/profile.d/conda.sh"   # or your conda installation
@@ -69,7 +69,7 @@ cd /path/to/ggplots
 
 ## 3. Produce Sable's results
 
-Follow the [Sable README](https://github.com/Sable-Incremental-Cache-Eviction/sable#readme) through its build step. The notebooks need both the run log and the timing log of these experiments:
+Follow the [Sable README](https://github.com/Sable-Incremental-Cache-Eviction/sable#readme) through its build step. The notebooks need the run log and the timing log of the following experiments:
 
 | Notebook | Sable experiments |
 |---|---|
@@ -77,7 +77,7 @@ Follow the [Sable README](https://github.com/Sable-Incremental-Cache-Eviction/sa
 | `results-bm` | the same four pipelines with `benchmark_2percent` … `benchmark_10percent` and `benchmark_cache_size_50K`, plus `ovn-logical-switch` with `benchmark_skipped_tables_0` … `benchmark_skipped_tables_3` |
 | `bm-time-series-*`, `bm-tte-cdf` | the five `ovn-logical-switch` end-to-end runs |
 
-Running these two commands in the Sable repository produces all of them (about 45 minutes):
+These commands, run in the Sable repository, produce all of them in about 45 minutes:
 
 ```bash
 cd ../sable
@@ -91,11 +91,11 @@ done
 cd ../ggplots
 ```
 
-`ls results/` should now list `sable-*.log` and `timing-*.log` files.
+Afterwards, `ls results/` lists the `sable-*.log` and `timing-*.log` files.
 
 ## 4. Generate the CSVs
 
-Two notebooks parse the logs and write `csv/`. Run `results-e2e` first; `results-bm` reads one of its CSVs.
+`results-e2e` and `results-bm` parse the logs into `csv/`. Run `results-e2e` first, since `results-bm` reads one of its CSVs.
 
 ```bash
 for nb in results-e2e results-bm; do
@@ -106,7 +106,7 @@ done
 
 ## 5. Generate the plots
 
-Each plot notebook reads `csv/` (some also read `results/` and `data/`) and writes PDFs to `generated/`:
+Each plot notebook reads `csv/`, some also read `results/` and `data/`, and each writes its PDFs to `generated/`:
 
 | Notebook | PDFs in `generated/` |
 |---|---|
@@ -149,7 +149,7 @@ done
 jupyter nbconvert --clear-output --inplace *.ipynb
 ```
 
-To open the notebooks interactively, run `jupyter lab` from the activated environment. To use the environment from VS Code or another editor, see [.claude/skills/vscode-jupyter-kernels](.claude/skills/vscode-jupyter-kernels/SKILL.md).
+Run `jupyter lab` from the activated environment to open the notebooks interactively. To use the environment from VS Code or another editor, see [.claude/skills/vscode-jupyter-kernels](.claude/skills/vscode-jupyter-kernels/SKILL.md).
 
 ## Troubleshooting
 
